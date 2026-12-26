@@ -1,0 +1,135 @@
+[submodule "sources/01-OSTP--PhysicsArtofModelling"]
+	path = sources/01-OSTP--PhysicsArtofModelling
+	url = https://github.com/OSTP/PhysicsArtofModelling.git
+[submodule "sources/02-troymessina--PhysicsArtOfModeling"]
+	path = sources/02-troymessina--PhysicsArtOfModeling
+	url = https://github.com/troymessina/PhysicsArtOfModeling.git
+[submodule "sources/03-openstax--osbooks-university-physics-bundle"]
+	path = sources/03-openstax--osbooks-university-physics-bundle
+	url = https://github.com/openstax/osbooks-university-physics-bundle.git
+[submodule "sources/04-openstax--osbooks-college-physics-bundle"]
+	path = sources/04-openstax--osbooks-college-physics-bundle
+	url = https://github.com/openstax/osbooks-college-physics-bundle.git
+[submodule "sources/05-QuadriviumPress--university-physics-bundle"]
+	path = sources/05-QuadriviumPress--university-physics-bundle
+	url = https://github.com/QuadriviumPress/university-physics-bundle.git
+[submodule "sources/06-QuadriviumPress--college-physics-bundle"]
+	path = sources/06-QuadriviumPress--college-physics-bundle
+	url = https://github.com/QuadriviumPress/college-physics-bundle.git
+[submodule "sources/07-QuadriviumPress--principlesOfMechanics"]
+	path = sources/07-QuadriviumPress--principlesOfMechanics
+	url = https://github.com/QuadriviumPress/principlesOfMechanics.git
+[submodule "sources/08-npettiaux--lightandmatter"]
+	path = sources/08-npettiaux--lightandmatter
+	url = https://github.com/npettiaux/lightandmatter.git
+[submodule "sources/09-bvirrion--one-physics-book"]
+	path = sources/09-bvirrion--one-physics-book
+	url = https://github.com/bvirrion/one-physics-book.git
+[submodule "sources/10-tamnd--physics3-handbook"]
+	path = sources/10-tamnd--physics3-handbook
+	url = https://github.com/tamnd/physics3-handbook.git
+[submodule "sources/11-saturnaxis--IntroPhysics"]
+	path = sources/11-saturnaxis--IntroPhysics
+	url = https://github.com/saturnaxis/IntroPhysics.git
+[submodule "sources/12-dmccreary--intro-to-physics-course"]
+	path = sources/12-dmccreary--intro-to-physics-course
+	url = https://github.com/dmccreary/intro-to-physics-course.git
+[submodule "sources/13-Giosue-tanz--Fisica_1"]
+	path = sources/13-Giosue-tanz--Fisica_1
+	url = https://github.com/Giosue-tanz/Fisica_1.git
+[submodule "sources/14-physicsapp--physicsapp.github.io"]
+	path = sources/14-physicsapp--physicsapp.github.io
+	url = https://github.com/physicsapp/physicsapp.github.io.git
+[submodule "sources/15-tahmeedhossain--GEN_Learning"]
+	path = sources/15-tahmeedhossain--GEN_Learning
+	url = https://github.com/tahmeedhossain/GEN_Learning.git
+[submodule "sources/20-DaitTHU--LaTeX-note"]
+	path = sources/20-DaitTHU--LaTeX-note
+	url = https://github.com/DaitTHU/LaTeX-note.git
+[submodule "sources/23-yunbianmailang--university-course-materials"]
+	path = sources/23-yunbianmailang--university-course-materials
+	url = https://github.com/yunbianmailang/university-course-materials.git
+[submodule "sources/24-yuxuan6426--general-physics-lab"]
+	path = sources/24-yuxuan6426--general-physics-lab
+	url = https://github.com/yuxuan6426/general-physics-lab.git
+[submodule "sources/25-HNNUYUXUAN--general-physics-lab"]
+	path = sources/25-HNNUYUXUAN--general-physics-lab
+	url = https://github.com/HNNUYUXUAN/general-physics-lab.git
+[submodule "sources/26-kami0410--physics-virtual-lab"]
+	path = sources/26-kami0410--physics-virtual-lab
+	url = https://github.com/kami0410/physics-virtual-lab.git
+[submodule "sources/27-HITSZ-OpenAuto--PHYS1002"]
+	path = sources/27-HITSZ-OpenAuto--PHYS1002
+	url = https://github.com/HITSZ-OpenAuto/PHYS1002.git
+[submodule "sources/28-Log-Dog012--phyexp"]
+	path = sources/28-Log-Dog012--phyexp
+	url = https://github.com/Log-Dog012/phyexp.git
+[submodule "sources/38-bryango--PKUGeneralPhyLabReport_LaTeX"]
+	path = sources/38-bryango--PKUGeneralPhyLabReport_LaTeX
+	url = https://github.com/bryango/PKUGeneralPhyLabReport_LaTeX.git
+[submodule "sources/39-bryango--PKUModernPhyLabReport_LaTeX"]
+	path = sources/39-bryango--PKUModernPhyLabReport_LaTeX
+	url = https://github.com/bryango/PKUModernPhyLabReport_LaTeX.git
+[submodule "sources/40-chaserhkj--ModPhyLab"]
+	path = sources/40-chaserhkj--ModPhyLab
+	url = https://github.com/chaserhkj/ModPhyLab.git
+[submodule "sources/43-troymessina--ElectronicsLab"]
+	path = sources/43-troymessina--ElectronicsLab
+	url = https://github.com/troymessina/ElectronicsLab.git
+[submodule "sources/44-etufino--Jupyter-Notebooks-in-Lab-Course-Uni-Potsdam"]
+	path = sources/44-etufino--Jupyter-Notebooks-in-Lab-Course-Uni-Potsdam
+	url = https://github.com/etufino/Jupyter-Notebooks-in-Lab-Course-Uni-Potsdam.git
+[submodule "sources/46-jeromefung--Physics-202-Lab-Data-Analysis"]
+	path = sources/46-jeromefung--Physics-202-Lab-Data-Analysis
+	url = https://github.com/jeromefung/Physics-202-Lab-Data-Analysis.git
+[submodule "sources/47-shzu-cse-labs--lab-physics-2026"]
+	path = sources/47-shzu-cse-labs--lab-physics-2026
+	url = https://github.com/shzu-cse-labs/lab-physics-2026.git
+[submodule "sources/48-ibeuler--LAB-Reports"]
+	path = sources/48-ibeuler--LAB-Reports
+	url = https://github.com/ibeuler/LAB-Reports.git
+[submodule "sources/52-woskar--pap2-lab-training"]
+	path = sources/52-woskar--pap2-lab-training
+	url = https://github.com/woskar/pap2-lab-training.git
+[submodule "sources/56-LuisLazaroMachado--computational-physics-lab"]
+	path = sources/56-LuisLazaroMachado--computational-physics-lab
+	url = https://github.com/LuisLazaroMachado/computational-physics-lab.git
+[submodule "sources/60-openUC2--TechnicalDocs-openUC2-HoloBox"]
+	path = sources/60-openUC2--TechnicalDocs-openUC2-HoloBox
+	url = https://github.com/openUC2/TechnicalDocs-openUC2-HoloBox.git
+[submodule "sources/61-royess--RealMichelson"]
+	path = sources/61-royess--RealMichelson
+	url = https://github.com/royess/RealMichelson.git
+[submodule "sources/62-abal313--fourier-optics-diffraction-python"]
+	path = sources/62-abal313--fourier-optics-diffraction-python
+	url = https://github.com/abal313/fourier-optics-diffraction-python.git
+[submodule "sources/65-phyphox--phyphox-android"]
+	path = sources/65-phyphox--phyphox-android
+	url = https://github.com/phyphox/phyphox-android.git
+[submodule "sources/66-phyphox--phyphox-ios"]
+	path = sources/66-phyphox--phyphox-ios
+	url = https://github.com/phyphox/phyphox-ios.git
+[submodule "sources/67-phyphox--phyphox-experiments"]
+	path = sources/67-phyphox--phyphox-experiments
+	url = https://github.com/phyphox/phyphox-experiments.git
+[submodule "sources/68-LaurentBerger--phyphox-py"]
+	path = sources/68-LaurentBerger--phyphox-py
+	url = https://github.com/LaurentBerger/phyphox-py.git
+[submodule "sources/69-Ciryanna--Phyerma"]
+	path = sources/69-Ciryanna--Phyerma
+	url = https://github.com/Ciryanna/Phyerma.git
+[submodule "sources/70-dionarley--awesome-physics"]
+	path = sources/70-dionarley--awesome-physics
+	url = https://github.com/dionarley/awesome-physics.git
+[submodule "sources/71-awelist--awesome-physics"]
+	path = sources/71-awelist--awesome-physics
+	url = https://github.com/awelist/awesome-physics.git
+[submodule "sources/73-EbookFoundation--free-science-books"]
+	path = sources/73-EbookFoundation--free-science-books
+	url = https://github.com/EbookFoundation/free-science-books.git
+[submodule "sources/76-tonyzedginidze--Free-Education"]
+	path = sources/76-tonyzedginidze--Free-Education
+	url = https://github.com/tonyzedginidze/Free-Education.git
+[submodule "sources/77-paider-nk--template-modern-physics-experiment-report"]
+	path = sources/77-paider-nk--template-modern-physics-experiment-report
+	url = https://github.com/paider-nk/template-modern-physics-experiment-report.git
